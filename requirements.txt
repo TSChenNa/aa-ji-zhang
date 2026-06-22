@@ -1,0 +1,2 @@
+# Python dependencies for the web backend
+Flask>=2.0

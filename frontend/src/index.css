@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; padding: 20px; }
+input, select, button, textarea { margin: 4px 0; }
+.card { border: 1px solid #ddd; padding: 12px; margin: 8px 0; }
+.container { max-width: 900px; margin: 0 auto; }
+
+.msg { padding: 8px 12px; margin-bottom: 12px; border-radius: 4px; }
+.msg.success { background: #e6ffed; color: #0b6623; border: 1px solid #b7f0c0 }
+.msg.error { background: #ffe6e6; color: #800; border: 1px solid #f1b3b3 }
